@@ -2,7 +2,7 @@
   <h2 align="center">Hirvin Faria</h2>
   
   <p align="center">🎓 Undergraduate in Computer Science</p>
-  <p align="center">💻 Front-End Developer with Javascript, React and React Native</p>
+  <p align="center">💻 Developer with Python</p>
   <p align="center">♿ Software Accessibility</p>
   
   <p align="center">
